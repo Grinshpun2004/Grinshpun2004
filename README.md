@@ -1,1 +1,28 @@
-IyBIaSwgSSdtIE1hcmsgR3JpbnNocHVuCgpDb21wdXRlciBTY2llbmNlIHN0dWRlbnQgYXQgKipOZXcgWW9yayBDaXR5IENvbGxlZ2Ugb2YgVGVjaG5vbG9neSAoQ1VOWSkqKiwgQnJvb2tseW4sIE5ZLgpCLlMuIGluIENvbXB1dGVyIFNjaWVuY2UgLSBleHBlY3RlZCBGYWxsIDIwMjcsIEdQQSAzLjgvNC4wLgoKSSBidWlsZCBiYWNrZW5kIGFwcGxpY2F0aW9ucyBpbiAqKlB5dGhvbioqIGFuZCAqKkZhc3RBUEkqKi4KCiMjIFRlY2ggc3RhY2sKCi0gKipMYW5ndWFnZXM6KiogUHl0aG9uLCBTUUwKLSAqKkJhY2tlbmQgJiBBUElzOioqIEZhc3RBUEksIFJFU1QgQVBJcwotICoqRGF0YWJhc2VzOioqIFBvc3RncmVTUUwsIFNRTGl0ZQotICoqVG9vbHMgJiBsaWJyYXJpZXM6KiogR2l0LCBEb2NrZXIsIHB5dGVzdCwgZGlzY29yZC5weSwgcHl0aG9uLXRlbGVncmFtLWJvdAoKIyMgUHJvamVjdHMKCi0gKipBSS1Qb3dlcmVkIFN0dWR5IEFzc2lzdGFudCoqIC0gRmFzdEFQSSArIFBvc3RncmVTUUwgYmFja2VuZCB0aGF0IHR1cm5zIHN0dWR5IGNvbnRlbnQgaW50byBleHBsYW5hdGlvbnMsIHN1bW1hcmllcywgYW5kIHByYWN0aWNlIHF1ZXN0aW9ucyB2aWEgYW4gQUkgQVBJLiBEb2NrZXJpemVkLCB3aXRoIGF1dG9tYXRlZCBweXRlc3QgdGVzdHMuCi0gKipUZWxlZ3JhbSAmIERpc2NvcmQgQXV0b21hdGlvbiBCb3RzKiogLSBib3RzIHRoYXQgYXV0b21hdGUgdXNlciBpbnRlcmFjdGlvbnMsIG5vdGlmaWNhdGlvbnMsIGFuZCBzY2hlZHVsZWQgdGFza3MsIHdpdGggU1FMaXRlLWJhY2tlZCB1c2VyIHByb2ZpbGVzIGFuZCBzZXR0aW5ncy4KLSAqKldlYXRoZXIgJiBGb3JlY2FzdCBBcHBsaWNhdGlvbioqIC0gRmFzdEFQSSBhcHAgcHJvdmlkaW5nIGN1cnJlbnQgY29uZGl0aW9ucyBhbmQgbXVsdGktZGF5IGZvcmVjYXN0cyB3aXRoIGxvY2F0aW9uIHNlYXJjaCBhbmQgU1FMaXRlIHJlc3BvbnNlIGNhY2hpbmcuCgojIyBXaGF0IEknbSBsb29raW5nIGZvcgoKQSBwYXJ0LXRpbWUgcmVtb3RlIFNvZnR3YXJlIEVuZ2luZWVyaW5nIC8gQmFja2VuZCBpbnRlcm5zaGlwIG9yIGp1bmlvciByb2xlLiBBdmFpbGFibGUgdG8gc3RhcnQgcmlnaHQgYXdheS4KCiMjIENvbnRhY3QKCi0gRW1haWw6IEdyaW5zaHB1bjExMjZAZ21haWwuY29tCi0gTG9jYXRpb246IEJyb29rbHluLCBOWQo=
+# Hi, I'm Mark Grinshpun
+
+Computer Science student at **New York City College of Technology (CUNY)**, Brooklyn, NY.
+B.S. in Computer Science - expected Fall 2027, GPA 3.8/4.0.
+
+I build backend applications in **Python** and **FastAPI**.
+
+## Tech stack
+
+- **Languages:** Python, SQL
+- **Backend & APIs:** FastAPI, REST APIs
+- **Databases:** PostgreSQL, SQLite
+- **Tools & libraries:** Git, Docker, pytest, discord.py, python-telegram-bot
+
+## Projects
+
+- **AI-Powered Study Assistant** - FastAPI + PostgreSQL backend that turns study content into explanations, summaries, and practice questions via an AI API. Dockerized, with automated pytest tests.
+- **Telegram & Discord Automation Bots** - bots that automate user interactions, notifications, and scheduled tasks, with SQLite-backed user profiles and settings.
+- **Weather & Forecast Application** - FastAPI app providing current conditions and multi-day forecasts with location search and SQLite response caching.
+
+## What I'm looking for
+
+A part-time remote Software Engineering / Backend internship or junior role. Available to start right away.
+
+## Contact
+
+- Email: Grinshpun1126@gmail.com
+- Location: Brooklyn, NY
